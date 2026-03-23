@@ -1,0 +1,11 @@
+public Factura(String numero, String fecha, double importe) {
+    this.numeroFactura = numero;
+    this.fecha = fecha;
+    if (importe < 0) {
+        System.out.println("ADVERTENCIA: Importe negativo, se establece a 0");
+        this.baseImponible = 0;
+    } else {
+        this.baseImponible = importe;
+    }
+    this.totalConIVA = this.baseImponible * IVA;
+}
